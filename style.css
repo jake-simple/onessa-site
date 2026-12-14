@@ -457,41 +457,7 @@ details p {
 }
 #departure small::before { background: #749bed }
 #expenses small::before { background: #ecac2e }
-#help { margin-top: 0 }
-#help a {
-  display: inline-block;
-  font-size: 15px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-decoration-color: #a5a69e;
-}
-#help a:hover { color: #5356ad }
-#help details:first-child summary { padding-top: 0 }
-.contact, details a { margin-top: 16px }
-.resources {
-  margin-top: 40px;
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 16px;
-}
-.resources div {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-}
 @media(max-width: 900px) {
   .trip { grid-template-columns: 1fr; gap: 16px }
   .souvenir { width: min(100%,510px); justify-self: center }
-}
-@media(max-width: 740px) {
-  #help { gap: 38px }
-  .resources { grid-template-columns: 1fr; gap: 10px }
-  .resources div { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 0 14px }
-  .resources strong { min-width: 68px }
-  .resources a { padding: 10px 0 }
-  #help a { font-size: 14px }
-}
-@media(max-width: 480px) {
-  nav a[href="#about"] { display: none }
 }
