@@ -120,22 +120,6 @@ article {
   box-shadow: 0 2px 3px #0001,0 19px 25px -10px #21160745,0 36px 50px -15px #21160730;
   border-radius: 23%;
   transform: rotate(var(--angle));
-  transition: transform .48s cubic-bezier(.2,.7,.3,1);
-}
-.art:hover .icon,.art:focus-visible .icon {
-  transform: rotate(0) scale(1.09);
-}
-.art b {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  border-radius: 50%;
-  background: #fffc;
-  width: 37px;
-  height: 37px;
-  display: grid;
-  place-items: center;
-  font: 23px Arial;
 }
 .line {
   justify-content: space-between;
@@ -196,35 +180,6 @@ footer {
   border-top: 1px solid #cccfc4;
   font-size: 14px;
 }
-dialog {
-  background: #f8f7f2;
-  color: inherit;
-  width: min(90vw,1020px);
-  max-height: 92dvh;
-  padding: 24px;
-  border-radius: 24px;
-  border: none;
-}
-dialog::backdrop {
-  background: #171715a6;
-}
-dialog .line {
-  margin: 0 0 20px;
-}
-dialog img {
-  width: 100%;
-  max-height: 60vh;
-  object-fit: contain;
-  display: block;
-}
-dialog button {
-  font-size: 30px;
-  line-height: 1.4;
-  width: 44px;
-}
-dialog .links {
-  margin-top: 20px;
-}
 html[lang=en] h1 {
   font-size: clamp(44px,5.45vw,96px);
   letter-spacing: -.078em;
@@ -248,9 +203,6 @@ html[lang=en] article p,html[lang=en] header p {
   .links {
     gap: 12px;
     font-size: 14px;
-  }
-  dialog .line {
-    flex-direction: row;
   }
 }
 @media(max-width:740px) {
@@ -306,14 +258,6 @@ html[lang=en] article p,html[lang=en] header p {
   nav button {
     padding: 3px 8px;
   }
-  dialog {
-    padding: 16px;
-  }
-}
-@media(prefers-reduced-motion:reduce) {
-  .icon {
-    transition: none;
-  }
 }
 #spendy {
   --base: #ffda69;
@@ -342,9 +286,6 @@ html[lang=en] article p,html[lang=en] header p {
 .skip:focus {
   top: 10px;
 }
-html:has(dialog[open]) {
-  overflow: hidden;
-}
 html {
   scroll-padding-top: 20px;
 }
@@ -369,9 +310,6 @@ html {
 }
 .logo, .icon {
   height: auto;
-}
-dialog img {
-  aspect-ratio: 16/9;
 }
 @media (max-width: 480px) {
   .links a, nav a, footer a {
