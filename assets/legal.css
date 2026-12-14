@@ -94,3 +94,24 @@ hr {
     --accent: #a99cff;
   }
 }
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+html:lang(ko) h1 {
+  letter-spacing: -.045em;
+  line-height: 1.22;
+}
